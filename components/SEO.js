@@ -7,7 +7,7 @@ const DEFAULT_META = {
   keywords:
     "Cornelius Owusu-Ansah, software engineer, product builder, founder, Gaderin, full stack developer, React, Next.js, Node.js, Accra Ghana, web development, engineering",
   siteUrl: "https://thecornisians.com",
-  defaultImage: "/corneliusportfolio.png",
+  defaultImage: "/og.png",
   twitterHandle: "@thecornisians",
 };
 
@@ -88,8 +88,8 @@ export default function SEO({
       <link rel="canonical" href={canonicalUrl} />
 
       {/* Theme & Icons */}
-      <meta name="theme-color" content="#050505" />
-      <meta name="color-scheme" content="dark" />
+      <meta name="theme-color" content="#ffffff" />
+      <meta name="color-scheme" content="light" />
       <link rel="icon" type="image/png" href="/favicon.png" />
       <link rel="apple-touch-icon" href="/favicon.png" />
 
