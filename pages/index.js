@@ -16,7 +16,7 @@ export default function Home({ articles }) {
     <div className="min-h-screen">
       <SEO
         title="Cornelius Owusu-Ansah — Software Engineer & Founder"
-        description="Cornelius Owusu-Ansah is a Ghanaian software engineer, product builder, and co-founder of Gaderin based in Accra. Building scalable digital products, web systems, and consumer tech."
+        description="Software engineer based in Accra, Ghana, and founder of Gaderin, a marketplace for discovering and booking experiences. See my projects and writing."
         canonical="/"
       />
       <Navbar />

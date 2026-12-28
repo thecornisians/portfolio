@@ -7,8 +7,8 @@ export default function AboutPage() {
   return (
     <div className="min-h-screen">
       <SEO
-        title="About"
-        description="Cornelius Owusu-Ansah is a Ghanaian software engineer and entrepreneur with 5+ years of experience building digital products and leading engineering."
+        title="About Cornelius Owusu-Ansah, Software Engineer in Accra"
+        description="Cornelius Owusu-Ansah is a software engineer and founder from Accra, Ghana, building Gaderin and digital products with React, Next.js and Node.js."
         canonical="/about"
       />
       <Navbar />
