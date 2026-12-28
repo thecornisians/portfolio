@@ -25,13 +25,14 @@ export default function Hero() {
       <div className="hero-top">
         <div>
           <h1>
-            <span>I’m Cornelius.</span> I build websites, apps and the odd beat.
+            <span>I’m Cornelius.</span> I build digital products and the odd beat.
           </h1>
           <p>
-            Software engineer in Accra, Ghana, and co-founder of{" "}
-            <a href="https://thegaderin.com/">Gaderin</a>, where people find and
-            book things to do. <Link href="/portfolio"><a>See my work</a></Link>
-            , or make some noise first.
+            Software engineer based in Accra, Ghana, and founder of{" "}
+            <a href="https://thegaderin.com/">Gaderin</a>, a marketplace for
+            discovering and booking experiences.{" "}
+            <Link href="/portfolio"><a>See my work</a></Link>, or make some
+            noise first.
           </p>
         </div>
         <div className="avatar">

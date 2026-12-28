@@ -1,12 +1,16 @@
 import Head from "next/head";
 
+// The live address. Canonical links, share images and the sitemap depend on it.
+export const SITE_URL = "https://www.corneliusowans.com";
+export const PERSON_ID = `${SITE_URL}/#person`;
+
 const DEFAULT_META = {
   title: "Cornelius Owusu-Ansah — Software Engineer & Founder",
   description:
-    "Cornelius Owusu-Ansah is a Ghanaian software engineer, product builder, and co-founder based in Accra. Specializing in full-stack engineering, scalable architecture, and digital products.",
+    "Software engineer based in Accra, Ghana, and founder of Gaderin, a marketplace for discovering and booking experiences.",
   keywords:
     "Cornelius Owusu-Ansah, software engineer, product builder, founder, Gaderin, full stack developer, React, Next.js, Node.js, Accra Ghana, web development, engineering",
-  siteUrl: "https://thecornisians.com",
+  siteUrl: SITE_URL,
   defaultImage: "/og.png",
   twitterHandle: "@thecornisians",
 };
@@ -20,6 +24,7 @@ export default function SEO({
   ogType = "website",
   publishedTime,
   structuredData,
+  extraData = [],
 }) {
   const metaTitle = title
     ? title.includes("Cornelius")
@@ -43,11 +48,12 @@ export default function SEO({
     "@graph": [
       {
         "@type": "Person",
-        "@id": `${DEFAULT_META.siteUrl}/#person`,
+        "@id": PERSON_ID,
         name: "Cornelius Owusu-Ansah",
         url: DEFAULT_META.siteUrl,
         image: `${DEFAULT_META.siteUrl}/portfolio-headshot.jpg`,
         jobTitle: "Software Engineer & Founder",
+        homeLocation: { "@type": "Place", name: "Accra, Ghana" },
         worksFor: {
           "@type": "Organization",
           name: "Gaderin",
@@ -67,9 +73,10 @@ export default function SEO({
         name: "Cornelius Owusu-Ansah",
         description: DEFAULT_META.description,
         publisher: {
-          "@id": `${DEFAULT_META.siteUrl}/#person`,
+          "@id": PERSON_ID,
         },
       },
+      ...extraData,
     ],
   };
 
@@ -87,12 +94,6 @@ export default function SEO({
       <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
       <link rel="canonical" href={canonicalUrl} />
 
-      {/* Theme & Icons */}
-      <meta name="theme-color" content="#ffffff" />
-      <meta name="color-scheme" content="light" />
-      <link rel="icon" type="image/png" href="/favicon.png" />
-      <link rel="apple-touch-icon" href="/favicon.png" />
-
       {/* Open Graph / Facebook / LinkedIn */}
       <meta property="og:type" content={ogType} />
       <meta property="og:site_name" content="Cornelius Owusu-Ansah" />
@@ -100,6 +101,12 @@ export default function SEO({
       <meta property="og:title" content={metaTitle} />
       <meta property="og:description" content={metaDesc} />
       <meta property="og:image" content={metaImage} />
+      {!ogImage && (
+        <>
+          <meta property="og:image:width" content="1200" />
+          <meta property="og:image:height" content="630" />
+        </>
+      )}
       <meta property="og:image:alt" content={metaTitle} />
       <meta property="og:locale" content="en_US" />
 

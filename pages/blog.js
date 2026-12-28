@@ -19,8 +19,8 @@ export default function Blog({ allPostsData }) {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Writing & Essays"
-        description="Essays, algorithmic deep-dives, and technical notes on software engineering, architecture, and product building by Cornelius Owusu-Ansah."
+        title="Writing by Cornelius Owusu-Ansah"
+        description="Essays and technical notes by Cornelius Owusu-Ansah on software engineering, algorithms, building products and starting things."
         canonical="/blog"
       />
       <Navbar />

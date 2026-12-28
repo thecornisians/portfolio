@@ -1,4 +1,4 @@
-import SEO from "../../components/SEO";
+import SEO, { SITE_URL } from "../../components/SEO";
 import Navbar from "../../components/Navbar";
 import Footer from "../../components/Footer";
 import { getAlllPostIds, getPostData } from "../../lib/posts";
@@ -20,10 +20,12 @@ export default function Post({ postData }) {
           headline: postData.title,
           description: postData.shortDescription,
           datePublished: postData.date,
+          mainEntityOfPage: `${SITE_URL}/blog/${postData.id}`,
+          image: `${SITE_URL}/og.png`,
           author: {
             "@type": "Person",
             name: "Cornelius Owusu-Ansah",
-            url: "https://thecornisians.com",
+            url: SITE_URL,
           },
           publisher: {
             "@type": "Person",

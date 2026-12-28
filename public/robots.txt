@@ -3,4 +3,4 @@ User-agent: *
 Allow: /
 
 # Sitemap
-Sitemap: https://thecornisians.com/sitemap.xml
+Sitemap: https://www.corneliusowans.com/sitemap.xml
