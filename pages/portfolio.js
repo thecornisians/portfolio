@@ -5,14 +5,14 @@ import AllProjects from "../components/AllProjects";
 
 export default function PortfolioPage() {
   return (
-    <div className="bg-black min-h-screen text-zinc-100 selection:bg-emerald-400 selection:text-black">
+    <div className="min-h-screen">
       <SEO
         title="Projects"
         description="Explore engineering projects, web applications, and digital platforms built by Cornelius Owusu-Ansah."
         canonical="/portfolio"
       />
       <Navbar />
-      <main className="pt-24 sm:pt-28 pb-16">
+      <main>
         <AllProjects />
       </main>
       <Footer />
