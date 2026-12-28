@@ -1,18 +1,19 @@
 import Image from "next/image";
 import Link from "next/link";
-import portrait from "../public/cornelius-portrait.jpg";
+import portrait from "../public/corneliusoa2.jpg";
+import seated from "../public/cornelius-seated.jpg";
 
 export function AboutTeaser() {
   return (
     <section className="band">
-      <div className="wrap teaser">
+      <div className="teaser">
         <div className="photo">
           <Image
-            src={portrait}
-            alt="Cornelius with arms folded, in a striped bomber jacket"
+            src={seated}
+            alt="Cornelius smiling in an armchair, holding a small microphone"
             fill
-            style={{ objectFit: "cover", objectPosition: "50% 12%" }}
-            sizes="(max-width: 740px) 92vw, 460px"
+            style={{ objectFit: "cover", objectPosition: "10% 33%" }}
+            sizes="(max-width: 740px) 100vw, 40vw"
           />
         </div>
         <div>
@@ -20,8 +21,8 @@ export function AboutTeaser() {
             I’m a software engineer and founder based in Accra, Ghana.
           </h2>
           <p>
-            Over the past five years, I’ve built digital products across
-            e-commerce, marketplaces and booking platforms. These days, I’m
+            Over the past five years, I’ve built digital products across{" "}
+            <span className="whitespace-nowrap">e-commerce</span>, marketplaces and booking platforms. These days, I’m
             building Gaderin and exploring the intersection of technology,
             business and human experiences.
           </p>
@@ -54,7 +55,7 @@ export default function About() {
         </p>
         <h2>Building Gaderin</h2>
         <p>
-          I co-founded <a href="https://thegaderin.com/">Gaderin</a> to change
+          I founded <a href="https://thegaderin.com/">Gaderin</a> to change
           how people discover, book and share experiences across Africa.
         </p>
         <p>
@@ -85,9 +86,10 @@ export default function About() {
       <div>
         <Image
           src={portrait}
-          alt="Cornelius with arms folded, in a striped bomber jacket"
+          alt="Cornelius smiling, in a black and red patterned shirt"
           style={{ width: "100%", height: "auto" }}
-          sizes="(max-width: 740px) 92vw, 460px"
+          // Larger than displayed, so it stays sharp on high-density screens
+          sizes="(max-width: 740px) 120vw, 640px"
           priority
         />
       </div>

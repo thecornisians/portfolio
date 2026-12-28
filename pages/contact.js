@@ -7,8 +7,8 @@ export default function Contact() {
   return (
     <div className="min-h-screen">
       <SEO
-        title="Contact"
-        description="Get in touch with Cornelius Owusu-Ansah for software engineering opportunities, product leadership, and collaboration."
+        title="Contact Cornelius Owusu-Ansah"
+        description="Have a project in mind? Get in touch with Cornelius Owusu-Ansah, a software engineer and founder based in Accra, Ghana."
         canonical="/contact"
       />
       <Navbar />

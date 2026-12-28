@@ -1,7 +1,7 @@
 ---
 title: "Binary Search"
 date: "2024-02-02"
-shortDescription: "Binary search is a searching algorithm designed for sorted array or list. Binary search efficiently narrows down the search space by repeatedly dividing our search interval in half until we locate the position of the element we are searching for."
+shortDescription: "How binary search works, when to use it instead of linear search, why it runs in O(log n) time, and how to write it in JavaScript."
 ---
 
 ## **Introduction**

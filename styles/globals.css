@@ -423,11 +423,15 @@ a.project:hover .shot img {
   background: var(--blue);
   color: #fff;
 }
+/* Text lines up with the page; the photo runs to the right edge of the screen. */
 .teaser {
+  --gutter: clamp(16px, 4vw, 48px);
   display: grid;
-  grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
-  gap: clamp(28px, 6vw, 88px);
+  grid-template-columns: minmax(0, 1fr) 40vw;
+  gap: clamp(28px, 5vw, 80px);
   align-items: center;
+  min-height: min(38vw, 820px);
+  padding-left: max(var(--gutter), (100% - 1200px) / 2);
 }
 .teaser > div:last-child {
   padding-block: clamp(48px, 7vw, 96px);
@@ -445,8 +449,8 @@ a.project:hover .shot img {
 }
 .photo {
   position: relative;
+  order: 1;
   align-self: stretch;
-  min-height: 460px;
 }
 .bio {
   display: grid;
@@ -757,11 +761,12 @@ footer {
   }
   .teaser {
     gap: 0;
+    padding-inline: var(--gutter);
   }
   .photo {
-    min-height: 0;
+    order: 0;
     aspect-ratio: 1;
-    margin-inline: calc(-1 * clamp(16px, 4vw, 48px));
+    margin-inline: calc(-1 * var(--gutter));
   }
   .posts a {
     grid-template-columns: minmax(0, 1fr) 22px;

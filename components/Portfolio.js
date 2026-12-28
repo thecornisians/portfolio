@@ -22,13 +22,13 @@ export default function Portfolio() {
         <div>
           <h3>Gaderin</h3>
           <p>
-            The company I co-founded. People use it to find a weekend activity;
+            The company I founded. People use it to find a weekend activity;
             hosts use it to run bookings and payments.
           </p>
           <dl>
             <div>
               <dt>Bookings</dt>
-              <dd>9,000+</dd>
+              <dd>14,000+</dd>
             </div>
             <div>
               <dt>Hosts</dt>
@@ -38,7 +38,7 @@ export default function Portfolio() {
         </div>
       </a>
       <div className="gallery two">
-        {rest.slice(0, 4).map((project) => (
+        {rest.slice(0, 2).map((project) => (
           <ProjectCard
             key={project.title}
             project={{ ...project, stack: null }}

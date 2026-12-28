@@ -9,7 +9,7 @@ export default function Footer() {
       <div className="wrap">
         {pathname !== "/contact" && (
           <div className="cta">
-            <h2>Got something you want built?</h2>
+            <h2>Let's build something together.</h2>
             <div>
               <Link href="/contact" className="button">
                 Send me a note
