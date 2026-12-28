@@ -1,6 +1,18 @@
 import { useEffect, useState } from "react";
 import CopyEmail from "./CopyEmail";
 
+async function fetchChallenge() {
+  const fallback = "Could not load verification. Please try again.";
+  try {
+    const res = await fetch("/api/contact-challenge", { cache: "no-store" });
+    const data = await res.json();
+    if (!res.ok) throw new Error(data.error || fallback);
+    return { challenge: data, error: "" };
+  } catch (err) {
+    return { challenge: null, error: err.message || fallback };
+  }
+}
+
 export default function Form() {
   const [formData, setFormData] = useState({
     name: "",
@@ -15,27 +27,20 @@ export default function Form() {
   const [challengeError, setChallengeError] = useState("");
   const [website, setWebsite] = useState("");
 
-  const loadChallenge = async () => {
+  const showChallenge = ({ challenge, error }) => {
+    setChallenge(challenge);
+    setChallengeError(error);
+  };
+
+  const loadChallenge = () => {
     setChallenge(null);
     setChallengeAnswer("");
     setChallengeError("");
-    try {
-      const res = await fetch("/api/contact-challenge", { cache: "no-store" });
-      const data = await res.json();
-      if (!res.ok)
-        throw new Error(
-          data.error || "Could not load verification. Please try again.",
-        );
-      setChallenge(data);
-    } catch (err) {
-      setChallengeError(
-        err.message || "Could not load verification. Please try again.",
-      );
-    }
+    fetchChallenge().then(showChallenge);
   };
 
   useEffect(() => {
-    loadChallenge();
+    fetchChallenge().then(showChallenge);
   }, []);
 
   const handleSubmit = async (e) => {

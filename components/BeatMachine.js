@@ -15,9 +15,13 @@ export default function BeatMachine({ onBeat }) {
   const machine = useRef(null);
   const state = useRef({});
   const beat = useRef(onBeat);
-  state.current.grid = grid;
-  state.current.tempo = tempo;
-  beat.current = onBeat;
+
+  // The scheduler runs outside React, so hand it the latest values.
+  useEffect(() => {
+    state.current.grid = grid;
+    state.current.tempo = tempo;
+    beat.current = onBeat;
+  }, [grid, tempo, onBeat]);
 
   const clearLights = useCallback(() => {
     pads.current

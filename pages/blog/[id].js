@@ -34,8 +34,8 @@ export default function Post({ postData }) {
       <Navbar />
 
       <main className="wrap page article">
-        <Link href="/blog">
-          <a className="link">All writing</a>
+        <Link href="/blog" className="link">
+          All writing
         </Link>
         <h1>{postData.title}</h1>
         <p className="date">

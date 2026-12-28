@@ -8,8 +8,8 @@ export default function Portfolio() {
     <section id="portfolio" className="wrap section">
       <div className="section-title">
         <h2>Selected work</h2>
-        <Link href="/portfolio">
-          <a className="link">All {projects.length} projects</a>
+        <Link href="/portfolio" className="link">
+          All {projects.length} projects
         </Link>
       </div>
       <a

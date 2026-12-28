@@ -11,8 +11,8 @@ export default function Footer() {
           <div className="cta">
             <h2>Got something you want built?</h2>
             <div>
-              <Link href="/contact">
-                <a className="button">Send me a note</a>
+              <Link href="/contact" className="button">
+                Send me a note
               </Link>
               <CopyEmail />
             </div>

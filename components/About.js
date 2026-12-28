@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import portrait from "../public/cornelius.JPG";
+import portrait from "../public/cornelius-portrait.jpg";
 
 export function AboutTeaser() {
   return (
@@ -10,9 +10,8 @@ export function AboutTeaser() {
           <Image
             src={portrait}
             alt="Cornelius with arms folded, in a striped bomber jacket"
-            layout="fill"
-            objectFit="cover"
-            objectPosition="50% 12%"
+            fill
+            style={{ objectFit: "cover", objectPosition: "50% 12%" }}
             sizes="(max-width: 740px) 92vw, 460px"
           />
         </div>
@@ -30,8 +29,8 @@ export function AboutTeaser() {
             Outside of work, I make beats, explore short films and write about
             what I’m learning across different disciplines.
           </p>
-          <Link href="/about">
-            <a className="link">More about me →</a>
+          <Link href="/about" className="link">
+            More about me →
           </Link>
         </div>
       </div>
@@ -77,7 +76,7 @@ export default function About() {
         </p>
         <h2>Off the clock</h2>
         <p>
-          I make <Link href="/"><a>beats</a></Link>, explore short films and{" "}
+          I make <Link href="/">beats</Link>, explore short films and{" "}
           <a href="https://cowans.substack.com">write about what I’m learning</a>
           . I’m curious about business, human behaviour, creativity and the
           ideas that shape how we live.
@@ -87,7 +86,7 @@ export default function About() {
         <Image
           src={portrait}
           alt="Cornelius with arms folded, in a striped bomber jacket"
-          layout="responsive"
+          style={{ width: "100%", height: "auto" }}
           sizes="(max-width: 740px) 92vw, 460px"
           priority
         />

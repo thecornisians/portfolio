@@ -30,7 +30,7 @@ export default function Hero() {
           <p>
             Software engineer in Accra, Ghana, and co-founder of{" "}
             <a href="https://thegaderin.com/">Gaderin</a>, where people find and
-            book things to do. <Link href="/portfolio"><a>See my work</a></Link>
+            book things to do. <Link href="/portfolio">See my work</Link>
             , or make some noise first.
           </p>
         </div>
@@ -39,7 +39,7 @@ export default function Hero() {
             <Image
               src={avatar}
               alt="Cartoon of Cornelius in headphones, waving hi"
-              layout="responsive"
+              style={{ width: "100%", height: "auto" }}
               sizes="(max-width: 740px) 150px, 330px"
               priority
             />

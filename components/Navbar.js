@@ -23,8 +23,7 @@ export default function Navbar() {
   return (
     <header>
       <nav className="wrap nav" aria-label="Main">
-        <Link href="/">
-          <a className="brand" aria-label="Cornelius, home">
+        <Link href="/" className="brand" aria-label="Cornelius, home">
             <svg
               width="32"
               height="32"
@@ -45,14 +44,15 @@ export default function Navbar() {
               ))}
             </svg>
             <span>Cornelius</span>
-          </a>
         </Link>
         <div className="links">
           {links.map(([href, label]) => (
-            <Link href={href} key={href}>
-              <a aria-current={pathname.startsWith(href) ? "page" : undefined}>
-                {label}
-              </a>
+            <Link
+              href={href}
+              key={href}
+              aria-current={pathname.startsWith(href) ? "page" : undefined}
+            >
+              {label}
             </Link>
           ))}
         </div>

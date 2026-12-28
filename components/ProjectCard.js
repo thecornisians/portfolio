@@ -7,9 +7,8 @@ export function Shot({ project, sizes, priority }) {
       <Image
         src={project.image}
         alt=""
-        layout="fill"
-        objectFit="cover"
-        objectPosition="top"
+        fill
+        style={{ objectFit: "cover", objectPosition: "top" }}
         sizes={sizes}
         priority={priority}
       />
